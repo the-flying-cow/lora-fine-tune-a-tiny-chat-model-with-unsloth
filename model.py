@@ -118,8 +118,16 @@ def format_instruction_example(example):
     
     return f"### Instruction:\n{example['instruction']}\n\n### Response:\n{example['response']}"
 
-# Step 11 - format_all_examples (not yet solved)
-# TODO: implement
+# Step 11 - format_all_examples
+def format_all_examples(examples):
+    """Format each instruction/response dict into a training string."""
+    # TODO: apply format_instruction_example to every example and return the list
+
+    formatted_examples= []
+    for example in examples:
+        formatted_examples.append(format_instruction_example(example))
+
+    return formatted_examples
 
 # Step 12 - build_text_dataset (not yet solved)
 # TODO: implement
