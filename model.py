@@ -85,8 +85,31 @@ def trainable_fraction(trainable_count, total_count):
 
     return trainable_count/total_count
 
-# Step 9 - build_instruction_examples (not yet solved)
-# TODO: implement
+# Step 9 - build_instruction_examples
+def build_instruction_examples():
+    """Return a small list of {'instruction', 'response'} dicts for SFT."""
+    # TODO: return a tiny hand-written list of instruction/response example dicts.
+    
+    instruct_ex= [
+        {
+          "instruction": "How have you been lately?",
+          "response": "I am fine, thank you!",
+        },
+        {
+          "instruction": "Summarize the main benefit of unit testing in one sentence.",
+          "response": "Unit testing catches bugs early by verifying that individual components of code work as expected in isolation.",
+        },
+        {
+          "instruction": "Convert 25 degrees Celsius to Fahrenheit.",
+          "response": "25 degrees Celsius is equal to 77 degrees Fahrenheit.",
+        },
+        {
+          "instruction": "Give me three healthy snack ideas.",
+          "response": "1. Apple slices with almond butter\n2. Greek yogurt with mixed berries\n3. Hummus with carrot and cucumber sticks",
+        }
+    ]
+
+    return instruct_ex
 
 # Step 10 - format_instruction_example (not yet solved)
 # TODO: implement
